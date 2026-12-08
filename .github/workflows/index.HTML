@@ -1,0 +1,2449 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mochi and Meow | Healthy Paws and Happy Hearts</title>
+
+    <!-- Google Fonts -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+   
+
+    <style>
+
+        :root {
+
+            --primary-purple: #6A359C;
+
+            --dark-purple: #4A1D75;
+
+            --light-purple: #F3E8FF;
+
+            --primary-pink: #E84A93;
+
+            --soft-pink: #FCE7F3;
+
+            --white: #FFFFFF;
+
+            --text-dark: #2D1E3E;
+
+            --text-gray: #645873;
+
+            --shadow: 0 10px 25px rgba(106, 53, 156, 0.12);
+
+        }
+
+
+        * {
+
+            margin: 0;
+
+            padding: 0;
+
+            box-sizing: border-box;
+
+            scroll-behavior: smooth;
+
+        }
+
+
+        body {
+
+            font-family: 'Poppins', 'Hind Siliguri', 'Noto Sans Devanagari', sans-serif;
+
+            color: var(--text-dark);
+
+            background-color: #FAF7FC;
+
+            line-height: 1.6;
+
+        }
+
+
+        h1, h2, h3, .brand-font {
+
+            font-family: 'Fredoka', 'Hind Siliguri', 'Noto Sans Devanagari', sans-serif;
+
+        }
+
+
+        /* Top Utility Bar with Language Switcher */
+
+        .top-bar {
+
+            background: var(--dark-purple);
+
+            color: var(--white);
+
+            padding: 8px 20px;
+
+            font-size: 0.85rem;
+
+        }
+
+
+        .top-bar-container {
+
+            max-width: 1200px;
+
+            margin: 0 auto;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            flex-wrap: wrap;
+
+            gap: 10px;
+
+        }
+
+
+        .top-contact {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 18px;
+
+            flex-wrap: wrap;
+
+        }
+
+
+        .top-contact a {
+
+            color: var(--white);
+
+            text-decoration: none;
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 6px;
+
+            transition: 0.3s;
+
+        }
+
+
+        .top-contact a:hover {
+
+            color: #FF85B8;
+
+        }
+
+
+        .lang-switcher {
+
+            display: flex;
+
+            align-items: center;
+
+            background: rgba(255, 255, 255, 0.15);
+
+            border-radius: 20px;
+
+            padding: 3px;
+
+            gap: 2px;
+
+        }
+
+
+        .lang-btn {
+
+            border: none;
+
+            background: transparent;
+
+            color: var(--white);
+
+            padding: 4px 12px;
+
+            border-radius: 16px;
+
+            font-size: 0.8rem;
+
+            font-weight: 600;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+
+            font-family: 'Poppins', 'Hind Siliguri', 'Noto Sans Devanagari', sans-serif;
+
+        }
+
+
+        .lang-btn.active {
+
+            background: var(--primary-pink);
+
+            color: var(--white);
+
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+
+        }
+
+
+        /* Navbar */
+
+        header {
+
+            background: var(--white);
+
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 1000;
+
+        }
+
+
+        .navbar {
+
+            max-width: 1200px;
+
+            margin: 0 auto;
+
+            padding: 12px 20px;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+        }
+
+
+        .logo-container {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 12px;
+
+            text-decoration: none;
+
+        }
+
+
+        .logo-container img {
+
+            height: 55px;
+
+            width: 55px;
+
+            border-radius: 50%;
+
+            object-fit: cover;
+
+            border: 2px solid var(--primary-pink);
+
+        }
+
+
+        .logo-text h1 {
+
+            font-size: 1.5rem;
+
+            color: var(--primary-purple);
+
+            line-height: 1.1;
+
+        }
+
+
+        .logo-text span {
+
+            color: var(--primary-pink);
+
+        }
+
+
+        .logo-text p {
+
+            font-size: 0.72rem;
+
+            color: var(--text-gray);
+
+            font-weight: 500;
+
+        }
+
+
+        .nav-links {
+
+            display: flex;
+
+            list-style: none;
+
+            gap: 22px;
+
+            align-items: center;
+
+        }
+
+
+        .nav-links a {
+
+            text-decoration: none;
+
+            color: var(--text-dark);
+
+            font-weight: 500;
+
+            font-size: 0.95rem;
+
+            transition: 0.3s;
+
+        }
+
+
+        .nav-links a:hover {
+
+            color: var(--primary-pink);
+
+        }
+
+
+        .btn-book {
+
+            background: linear-gradient(135deg, var(--primary-purple), var(--primary-pink));
+
+            color: var(--white) !important;
+
+            padding: 10px 22px;
+
+            border-radius: 30px;
+
+            font-weight: 600;
+
+            box-shadow: 0 4px 12px rgba(232, 74, 147, 0.3);
+
+        }
+
+
+        .btn-book:hover {
+
+            transform: translateY(-2px);
+
+            box-shadow: 0 6px 18px rgba(232, 74, 147, 0.4);
+
+        }
+
+
+        /* Hero Section */
+
+        .hero {
+
+            background: linear-gradient(135deg, var(--light-purple) 0%, var(--soft-pink) 100%);
+
+            padding: 70px 20px;
+
+            position: relative;
+
+            overflow: hidden;
+
+        }
+
+
+        .hero-container {
+
+            max-width: 1200px;
+
+            margin: 0 auto;
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 40px;
+
+            align-items: center;
+
+        }
+
+
+        .hero-badge {
+
+            display: inline-block;
+
+            background: var(--white);
+
+            color: var(--primary-pink);
+
+            padding: 6px 16px;
+
+            border-radius: 20px;
+
+            font-weight: 600;
+
+            font-size: 0.85rem;
+
+            margin-bottom: 15px;
+
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+
+        }
+
+
+        .hero-content h2 {
+
+            font-size: 2.9rem;
+
+            color: var(--primary-purple);
+
+            line-height: 1.2;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .hero-content h2 span {
+
+            color: var(--primary-pink);
+
+        }
+
+
+        .hero-content p {
+
+            font-size: 1.05rem;
+
+            color: var(--text-gray);
+
+            margin-bottom: 28px;
+
+        }
+
+
+        .hero-buttons {
+
+            display: flex;
+
+            gap: 14px;
+
+            flex-wrap: wrap;
+
+        }
+
+
+        .btn-primary {
+
+            background: var(--primary-purple);
+
+            color: var(--white);
+
+            padding: 13px 26px;
+
+            border-radius: 30px;
+
+            text-decoration: none;
+
+            font-weight: 600;
+
+            transition: 0.3s;
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 8px;
+
+        }
+
+
+        .btn-primary:hover {
+
+            background: var(--dark-purple);
+
+            transform: translateY(-2px);
+
+        }
+
+
+        .btn-secondary {
+
+            background: var(--white);
+
+            color: var(--primary-pink);
+
+            border: 2px solid var(--primary-pink);
+
+            padding: 11px 24px;
+
+            border-radius: 30px;
+
+            text-decoration: none;
+
+            font-weight: 600;
+
+            transition: 0.3s;
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 8px;
+
+        }
+
+
+        .btn-secondary:hover {
+
+            background: var(--primary-pink);
+
+            color: var(--white);
+
+        }
+
+
+        .hero-image {
+
+            text-align: center;
+
+        }
+
+
+        .hero-image img {
+
+            width: 100%;
+
+            max-width: 440px;
+
+            border-radius: 30px;
+
+            box-shadow: 0 20px 40px rgba(106, 53, 156, 0.2);
+
+            border: 6px solid var(--white);
+
+        }
+
+
+        /* Section Common Styles */
+
+        section {
+
+            padding: 75px 20px;
+
+        }
+
+
+        .container {
+
+            max-width: 1200px;
+
+            margin: 0 auto;
+
+        }
+
+
+        .section-header {
+
+            text-align: center;
+
+            margin-bottom: 50px;
+
+        }
+
+
+        .section-header span {
+
+            color: var(--primary-pink);
+
+            font-weight: 600;
+
+            text-transform: uppercase;
+
+            letter-spacing: 1px;
+
+            font-size: 0.85rem;
+
+        }
+
+
+        .section-header h2 {
+
+            font-size: 2.4rem;
+
+            color: var(--primary-purple);
+
+            margin-top: 5px;
+
+        }
+
+
+        .section-header p {
+
+            color: var(--text-gray);
+
+            max-width: 620px;
+
+            margin: 10px auto 0;
+
+        }
+
+
+        /* Grooming Pricing Section */
+
+        .grooming-section {
+
+            background: var(--white);
+
+        }
+
+
+        .pricing-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+            gap: 25px;
+
+            margin-bottom: 35px;
+
+        }
+
+
+        .price-card {
+
+            background: #FAF7FC;
+
+            border-radius: 24px;
+
+            padding: 28px;
+
+            border: 2px solid #EFE4FA;
+
+            transition: 0.3s;
+
+            position: relative;
+
+            overflow: hidden;
+
+        }
+
+
+        .price-card:hover {
+
+            transform: translateY(-6px);
+
+            border-color: var(--primary-pink);
+
+            box-shadow: var(--shadow);
+
+        }
+
+
+        .card-header-badge {
+
+            background: linear-gradient(135deg, var(--primary-purple), #8A4EC7);
+
+            color: var(--white);
+
+            padding: 10px 20px;
+
+            border-radius: 50px;
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 8px;
+
+            font-family: 'Fredoka', 'Hind Siliguri', 'Noto Sans Devanagari', sans-serif;
+
+            font-size: 1.2rem;
+
+            margin-bottom: 12px;
+
+        }
+
+
+        .card-header-badge.pink {
+
+            background: linear-gradient(135deg, var(--primary-pink), #FF6BA8);
+
+        }
+
+
+        .package-note {
+
+            font-size: 0.82rem;
+
+            color: var(--primary-pink);
+
+            font-weight: 600;
+
+            margin-bottom: 15px;
+
+            background: var(--soft-pink);
+
+            padding: 5px 12px;
+
+            border-radius: 10px;
+
+            display: inline-block;
+
+        }
+
+
+        .price-list {
+
+            list-style: none;
+
+            margin-top: 10px;
+
+        }
+
+
+        .price-list li {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            padding: 10px 0;
+
+            border-bottom: 1px dashed #DFC9F2;
+
+            font-size: 0.95rem;
+
+            font-weight: 500;
+
+        }
+
+
+        .price-list li:last-child {
+
+            border-bottom: none;
+
+        }
+
+
+        .price-tag {
+
+            background: var(--soft-pink);
+
+            color: var(--primary-purple);
+
+            font-weight: 700;
+
+            padding: 4px 14px;
+
+            border-radius: 20px;
+
+            font-size: 0.95rem;
+
+            white-space: nowrap;
+
+        }
+
+
+        /* Add-on Cleaning Card */
+
+        .cleaning-banner {
+
+            background: linear-gradient(135deg, var(--light-purple), var(--soft-pink));
+
+            border-radius: 24px;
+
+            padding: 30px;
+
+            border: 2px solid var(--primary-pink);
+
+        }
+
+
+        .cleaning-title {
+
+            text-align: center;
+
+            margin-bottom: 20px;
+
+        }
+
+
+        .cleaning-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+
+            gap: 15px;
+
+        }
+
+
+        .cleaning-item {
+
+            background: var(--white);
+
+            padding: 15px;
+
+            border-radius: 16px;
+
+            text-align: center;
+
+            box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+
+        }
+
+
+        .cleaning-item h4 {
+
+            font-size: 0.95rem;
+
+            color: var(--text-dark);
+
+            margin-bottom: 6px;
+
+        }
+
+
+        .cleaning-item span {
+
+            background: var(--primary-purple);
+
+            color: var(--white);
+
+            padding: 3px 12px;
+
+            border-radius: 15px;
+
+            font-weight: 600;
+
+            font-size: 0.88rem;
+
+        }
+
+
+        /* Products Section */
+
+        .category-tabs {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 12px;
+
+            flex-wrap: wrap;
+
+            margin-bottom: 35px;
+
+        }
+
+
+        .tab-btn {
+
+            padding: 10px 22px;
+
+            border-radius: 25px;
+
+            border: 2px solid var(--primary-purple);
+
+            background: transparent;
+
+            color: var(--primary-purple);
+
+            font-weight: 600;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+
+            font-family: 'Poppins', 'Hind Siliguri', 'Noto Sans Devanagari', sans-serif;
+
+        }
+
+
+        .tab-btn.active, .tab-btn:hover {
+
+            background: var(--primary-purple);
+
+            color: var(--white);
+
+        }
+
+
+        .products-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+
+            gap: 25px;
+
+        }
+
+
+        .product-card {
+
+            background: var(--white);
+
+            border-radius: 20px;
+
+            overflow: hidden;
+
+            box-shadow: var(--shadow);
+
+            transition: 0.3s;
+
+            display: flex;
+
+            flex-direction: column;
+
+        }
+
+
+        .product-card:hover {
+
+            transform: translateY(-5px);
+
+        }
+
+
+        .product-img {
+
+            height: 220px;
+
+            background: #F3E8FF;
+
+            position: relative;
+
+            overflow: hidden;
+
+        }
+
+
+        .product-img img {
+
+            width: 100%;
+
+            height: 100%;
+
+            object-fit: cover;
+
+        }
+
+
+        .product-badge {
+
+            position: absolute;
+
+            top: 12px;
+
+            left: 12px;
+
+            background: var(--primary-pink);
+
+            color: var(--white);
+
+            font-size: 0.75rem;
+
+            font-weight: 600;
+
+            padding: 4px 12px;
+
+            border-radius: 15px;
+
+        }
+
+
+        .product-info {
+
+            padding: 20px;
+
+            flex-grow: 1;
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: space-between;
+
+        }
+
+
+        .product-info h3 {
+
+            font-size: 1.2rem;
+
+            color: var(--primary-purple);
+
+            margin-bottom: 6px;
+
+        }
+
+
+        .product-info p {
+
+            font-size: 0.88rem;
+
+            color: var(--text-gray);
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .btn-enquire {
+
+            display: block;
+
+            text-align: center;
+
+            background: var(--light-purple);
+
+            color: var(--primary-purple);
+
+            padding: 10px;
+
+            border-radius: 12px;
+
+            text-decoration: none;
+
+            font-weight: 600;
+
+            font-size: 0.9rem;
+
+            transition: 0.3s;
+
+        }
+
+
+        .btn-enquire:hover {
+
+            background: var(--primary-purple);
+
+            color: var(--white);
+
+        }
+
+
+        /* Store Showcase */
+
+        .store-banner {
+
+            background: var(--primary-purple);
+
+            color: var(--white);
+
+            border-radius: 30px;
+
+            overflow: hidden;
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            align-items: center;
+
+        }
+
+
+        .store-text {
+
+            padding: 45px;
+
+        }
+
+
+        .store-text h2 {
+
+            font-size: 2.2rem;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .store-text p {
+
+            color: #E9D8FD;
+
+            margin-bottom: 20px;
+
+        }
+
+
+        .store-features {
+
+            list-style: none;
+
+            margin-bottom: 25px;
+
+        }
+
+
+        .store-features li {
+
+            margin-bottom: 10px;
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+        }
+
+
+        .store-features i {
+
+            color: #FF85B8;
+
+        }
+
+
+        .store-actions {
+
+            display: flex;
+
+            gap: 12px;
+
+            flex-wrap: wrap;
+
+        }
+
+
+        .btn-map {
+
+            background: var(--white);
+
+            color: var(--primary-purple);
+
+            padding: 10px 20px;
+
+            border-radius: 30px;
+
+            text-decoration: none;
+
+            font-weight: 600;
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 8px;
+
+            transition: 0.3s;
+
+        }
+
+
+        .btn-map:hover {
+
+            background: var(--soft-pink);
+
+            transform: translateY(-2px);
+
+        }
+
+
+        .store-photo img {
+
+            width: 100%;
+
+            height: 100%;
+
+            min-height: 360px;
+
+            object-fit: cover;
+
+            display: block;
+
+        }
+
+
+        /* Booking & Contact Section */
+
+        .booking-box {
+
+            background: var(--white);
+
+            border-radius: 25px;
+
+            padding: 40px;
+
+            box-shadow: var(--shadow);
+
+            max-width: 820px;
+
+            margin: 0 auto;
+
+            border-top: 6px solid var(--primary-pink);
+
+        }
+
+
+        .contact-strip {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 20px;
+
+            flex-wrap: wrap;
+
+            margin-bottom: 25px;
+
+            padding-bottom: 20px;
+
+            border-bottom: 1px dashed #E2D4F0;
+
+        }
+
+
+        .contact-pill {
+
+            background: var(--light-purple);
+
+            color: var(--primary-purple);
+
+            padding: 8px 18px;
+
+            border-radius: 25px;
+
+            text-decoration: none;
+
+            font-weight: 600;
+
+            font-size: 0.9rem;
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 8px;
+
+            transition: 0.3s;
+
+        }
+
+
+        .contact-pill:hover {
+
+            background: var(--primary-pink);
+
+            color: var(--white);
+
+        }
+
+
+        .form-grid {
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 18px;
+
+        }
+
+
+        .form-group {
+
+            display: flex;
+
+            flex-direction: column;
+
+        }
+
+
+        .form-group.full {
+
+            grid-column: span 2;
+
+        }
+
+
+        .form-group label {
+
+            font-size: 0.88rem;
+
+            font-weight: 600;
+
+            margin-bottom: 6px;
+
+            color: var(--text-dark);
+
+        }
+
+
+        .form-group input, .form-group select {
+
+            padding: 12px 15px;
+
+            border: 1.5px solid #E2D4F0;
+
+            border-radius: 12px;
+
+            font-family: 'Poppins', 'Hind Siliguri', 'Noto Sans Devanagari', sans-serif;
+
+            font-size: 0.95rem;
+
+            outline: none;
+
+        }
+
+
+        .form-group input:focus, .form-group select:focus {
+
+            border-color: var(--primary-pink);
+
+        }
+
+
+        .btn-submit {
+
+            background: linear-gradient(135deg, var(--primary-purple), var(--primary-pink));
+
+            color: var(--white);
+
+            border: none;
+
+            padding: 14px;
+
+            border-radius: 14px;
+
+            font-size: 1rem;
+
+            font-weight: 600;
+
+            cursor: pointer;
+
+            margin-top: 10px;
+
+            transition: 0.3s;
+
+            width: 100%;
+
+        }
+
+
+        .btn-submit:hover {
+
+            opacity: 0.95;
+
+            transform: translateY(-2px);
+
+        }
+
+
+        /* Footer */
+
+        footer {
+
+            background: #241136;
+
+            color: #D8C7EB;
+
+            padding: 50px 20px 25px;
+
+            text-align: center;
+
+        }
+
+
+        .footer-tagline {
+
+            font-family: 'Fredoka', sans-serif;
+
+            font-size: 1.3rem;
+
+            color: #FF85B8;
+
+            letter-spacing: 2px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .footer-contact-links {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 20px;
+
+            flex-wrap: wrap;
+
+            margin: 15px 0;
+
+        }
+
+
+        .footer-contact-links a {
+
+            color: #FFFFFF;
+
+            text-decoration: none;
+
+            font-size: 0.95rem;
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 6px;
+
+        }
+
+
+        .footer-contact-links a:hover {
+
+            color: #FF85B8;
+
+        }
+
+
+        .social-icons {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 15px;
+
+            margin: 20px 0;
+
+        }
+
+
+        .social-icons a {
+
+            width: 42px;
+
+            height: 42px;
+
+            background: rgba(255,255,255,0.1);
+
+            color: var(--white);
+
+            border-radius: 50%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            text-decoration: none;
+
+            transition: 0.3s;
+
+        }
+
+
+        .social-icons a:hover {
+
+            background: var(--primary-pink);
+
+        }
+
+
+        /* Floating WhatsApp */
+
+        .whatsapp-float {
+
+            position: fixed;
+
+            bottom: 25px;
+
+            right: 25px;
+
+            background: #25D366;
+
+            color: white;
+
+            width: 60px;
+
+            height: 60px;
+
+            border-radius: 50%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            font-size: 30px;
+
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+
+            z-index: 1000;
+
+            text-decoration: none;
+
+            transition: 0.3s;
+
+        }
+
+
+        .whatsapp-float:hover {
+
+            transform: scale(1.1);
+
+        }
+
+
+        /* Responsive */
+
+        @media (max-width: 768px) {
+
+            .hero-container, .store-banner {
+
+                grid-template-columns: 1fr;
+
+            }
+
+            .hero-content h2 {
+
+                font-size: 2.2rem;
+
+            }
+
+            .nav-links {
+
+                display: none;
+
+            }
+
+            .form-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+            .form-group.full {
+
+                grid-column: span 1;
+
+            }
+
+            .top-bar-container {
+
+                justify-content: center;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+    <!-- Top Bar with Phone, Map & Language Switcher (English | বাংলা | हिन्दी) -->
+
+    <div class="top-bar">
+
+        <div class="top-bar-container">
+
+            <div class="top-contact">
+
+                <a href="tel:+919830156503"><i class="fas fa-phone-alt"></i> +91 98301 56503</a>
+
+                <a href="https://maps.app.goo.gl/3ptx5JWLwRHrmEYq5?g_st=aw" target="_blank">
+
+                    <i class="fas fa-map-marker-alt"></i>
+
+                    <span data-en="Find Store on Google Maps" data-bn="গুগল ম্যাপে স্টোর দেখুন" data-hi="गूगल मैप्स पर स्टोर देखें">Find Store on Google Maps</span>
+
+                </a>
+
+            </div>
+
+            <div class="lang-switcher">
+
+                <button class="lang-btn active" id="btn-en" onclick="setLanguage('en')">English</button>
+
+                <button class="lang-btn" id="btn-bn" onclick="setLanguage('bn')">বাংলা</button>
+
+                <button class="lang-btn" id="btn-hi" onclick="setLanguage('hi')">हिन्दी</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Header / Navigation -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <a href="#" class="logo-container">
+
+                <img src="Logo.png" alt="Mochi and Meow Logo">
+
+                <div class="logo-text">
+
+                    <h1>mochi <span>and</span> meow</h1>
+
+                    <p data-en="Healthy paws and happy hearts" data-bn="সুস্থ থাবা আর খুশি মন" data-hi="स्वस्थ पंजे और खुश दिल">Healthy paws and happy hearts</p>
+
+                </div>
+
+            </a>
+
+            <ul class="nav-links">
+
+                <li><a href="#home" data-en="Home" data-bn="হোম" data-hi="होम">Home</a></li>
+
+                <li><a href="#grooming" data-en="Grooming Rates" data-bn="গ্রুমিং রেট" data-hi="ग्रूमिंग रेट्स">Grooming Rates</a></li>
+
+                <li><a href="#products" data-en="Pet Store" data-bn="পেট স্টোর" data-hi="पेट स्टोर">Pet Store</a></li>
+
+                <li><a href="https://maps.app.goo.gl/3ptx5JWLwRHrmEYq5?g_st=aw" target="_blank" data-en="Location" data-bn="লোকেশন" data-hi="लोकेशन">Location</a></li>
+
+                <li><a href="#booking" class="btn-book" data-en="Book Spa" data-bn="বুকিং করুন" data-hi="स्पा बुक करें">Book Spa</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-container">
+
+            <div class="hero-content">
+
+                <span class="hero-badge"><i class="fas fa-paw"></i> <span data-en="Premium Pet Spa & Supplies" data-bn="প্রিমিয়াম পেট স্পা এবং স্টোর" data-hi="प्रीमियम पेट स्पा और सप्लाई">Premium Pet Spa & Supplies</span></span>
+
+                <h2 data-en="Because They Deserve The <span>Very Best!</span>" data-bn="কারণ ওরাও সেরা যত্নের <span>অধিকারী!</span>" data-hi="क्योंकि वे सबसे बेहतरीन देखभाल के <span>हकदार हैं!</span>">Because They Deserve The <span>Very Best!</span></h2>
+
+                <p data-en="Welcome to <strong>Mochi and Meow</strong> — your trusted neighborhood destination in Kalyani for gentle dog & cat grooming, nutritious pet food, dental chews, toys, and everyday accessories." data-bn="<strong>Mochi and Meow</strong>-এ আপনাকে স্বাগতম — কল্যাণীতে আপনার আদরের কুকুর ও বিড়ালের যত্নশীল গ্রুমিং, পুষ্টিকর খাবার, ডেন্টাল চিউ, খেলনা এবং প্রয়োজনীয় অ্যাক্সেসরিজের বিশ্বস্ত ঠিকানা।" data-hi="<strong>Mochi and Meow</strong> में आपका स्वागत है — कल्याणी में आपके प्यारे कुत्तों और बिल्लियों की सौम्य ग्रूमिंग, पौष्टिक भोजन, डेंटल च्यूज़, खिलौने और रोज़मर्रा के सामान के लिए आपका भरोसेमंद स्थान।">Welcome to <strong>Mochi and Meow</strong> — your trusted neighborhood destination in Kalyani for gentle dog & cat grooming, nutritious pet food, dental chews, toys, and everyday accessories.</p>
+
+                <div class="hero-buttons">
+
+                    <a href="#grooming" class="btn-primary"><i class="fas fa-cut"></i> <span data-en="View Grooming Rates" data-bn="গ্রুমিং রেট দেখুন" data-hi="ग्रूमिंग रेट्स देखें">View Grooming Rates</span></a>
+
+                    <a href="https://maps.app.goo.gl/3ptx5JWLwRHrmEYq5?g_st=aw" target="_blank" class="btn-secondary"><i class="fas fa-map-marker-alt"></i> <span data-en="Visit Store" data-bn="স্টোর লোকেশন" data-hi="स्टोर पर आएं">Visit Store</span></a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img src="Logo.png" alt="Mochi and Meow Brand">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Grooming Rate Chart Section -->
+
+    <section class="grooming-section" id="grooming">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span><i class="fas fa-spa"></i> Groom • Care • Love</span>
+
+                <h2 data-en="Pet Grooming Rate Chart" data-bn="পেট গ্রুমিং রেট চার্ট" data-hi="पेट ग्रूमिंग रेट चार्ट">Pet Grooming Rate Chart</h2>
+
+                <p data-en="Hygienic, stress-free, and loving grooming sessions tailored for dogs and cats of all breeds and coat types." data-bn="সব প্রজাতির কুকুর ও বিড়ালের জন্য স্বাস্থ্যকর, আরামদায়ক এবং যত্নশীল গ্রুমিং পরিষেবা।" data-hi="सभी नस्लों के कुत्तों और बिल्लियों के लिए स्वच्छ, तनाव-मुक्त और प्यार भरी ग्रूमिंग सेवाएं।">Hygienic, stress-free, and loving grooming sessions tailored for dogs and cats of all breeds and coat types.</p>
+
+            </div>
+
+
+            <div class="pricing-grid">
+
+                <!-- Normal Bath -->
+
+                <div class="price-card">
+
+                    <div class="card-header-badge">
+
+                        <i class="fas fa-bath"></i> <span data-en="Normal Bath" data-bn="নরমাল বাথ" data-hi="नॉर्मल बाथ">Normal Bath</span>
+
+                    </div>
+
+                    <ul class="price-list">
+
+                        <li><span data-en="Small Breed Short Coat" data-bn="স্মল ব্রিড (শর্ট কোট)" data-hi="स्मॉल ब्रीड (शॉर्ट कोट)">Small Breed Short Coat</span> <span class="price-tag">₹800</span></li>
+
+                        <li><span data-en="Small Breed Long Coat" data-bn="স্মল ব্রিড (লং কোট)" data-hi="स्मॉल ब्रीड (लॉन्ग कोट)">Small Breed Long Coat</span> <span class="price-tag">₹1,200</span></li>
+
+                        <li><span data-en="Large Breed Short Coat" data-bn="লার্জ ব্রিড (শর্ট কোট)" data-hi="लार्ज ब्रीड (शॉर्ट कोट)">Large Breed Short Coat</span> <span class="price-tag">₹1,200</span></li>
+
+                        <li><span data-en="Large Breed Long Coat" data-bn="লার্জ ব্রিড (লং কোট)" data-hi="लार्ज ब्रीड (लॉन्ग कोट)">Large Breed Long Coat</span> <span class="price-tag">₹1,500</span></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Special Bath -->
+
+                <div class="price-card">
+
+                    <div class="card-header-badge pink">
+
+                        <i class="fas fa-sparkles"></i> <span data-en="Special Bath" data-bn="স্পেশাল বাথ" data-hi="स्पेशल बाथ">Special Bath</span>
+
+                    </div>
+
+                    <div>
+
+                        <span class="package-note" data-en="Includes: Bath + Knots Cleaning" data-bn="প্যাকেজে থাকছে: বাথ + জট পরিষ্কার" data-hi="पैकेज में शामिल: बाथ + गांठों की सफाई">Includes: Bath + Knots Cleaning</span>
+
+                    </div>
+
+                    <ul class="price-list">
+
+                        <li><span data-en="Small Breed Long Coat" data-bn="স্মল ব্রিড (লং কোট)" data-hi="स्मॉल ब्रीड (लॉन्ग कोट)">Small Breed Long Coat</span> <span class="price-tag">₹2,100</span></li>
+
+                        <li><span data-en="Large Breed Long Coat" data-bn="লার্জ ব্রিড (লং কোট)" data-hi="लार्ज ब्रीड (लॉन्ग कोट)">Large Breed Long Coat</span> <span class="price-tag">₹2,600</span></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Full Grooming -->
+
+                <div class="price-card">
+
+                    <div class="card-header-badge">
+
+                        <i class="fas fa-cut"></i> <span data-en="Full Grooming" data-bn="ফুল গ্রুমিং" data-hi="फुल ग्रूमिंग">Full Grooming</span>
+
+                    </div>
+
+                    <div>
+
+                        <span class="package-note" data-en="Includes: Bath + Haircut + 6 Cleaning" data-bn="প্যাকেজে থাকছে: বাথ + হেয়ারকাট + ৬টি ক্লিনিং" data-hi="पैकेज में शामिल: बाथ + हेयरकट + 6 क्लीनिंग">Includes: Bath + Haircut + 6 Cleaning</span>
+
+                    </div>
+
+                    <ul class="price-list">
+
+                        <li><span data-en="Small Breed Short Coat" data-bn="স্মল ব্রিড (শর্ট কোট)" data-hi="स्मॉल ब्रीड (शॉर्ट कोट)">Small Breed Short Coat</span> <span class="price-tag">₹1,300</span></li>
+
+                        <li><span data-en="Small Breed Long Coat" data-bn="স্মল ব্রিড (লং কোট)" data-hi="स्मॉल ब्रीड (लॉन्ग कोट)">Small Breed Long Coat</span> <span class="price-tag">₹2,600</span></li>
+
+                        <li><span data-en="Large Breed Short Coat" data-bn="লার্জ ব্রিড (শর্ট কোট)" data-hi="लार्ज ब्रीड (शॉर्ट कोट)">Large Breed Short Coat</span> <span class="price-tag">₹1,800</span></li>
+
+                        <li><span data-en="Large Breed Long Coat" data-bn="লার্জ ব্রিড (লং কোট)" data-hi="लार्ज ब्रीड (लॉन्ग कोट)">Large Breed Long Coat</span> <span class="price-tag">₹3,000</span></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Full Cat Grooming -->
+
+                <div class="price-card">
+
+                    <div class="card-header-badge pink">
+
+                        <i class="fas fa-cat"></i> <span data-en="Full Cat Grooming" data-bn="ফুল ক্যাট গ্রুমিং" data-hi="फुल कैट ग्रूमिंग">Full Cat Grooming</span>
+
+                    </div>
+
+                    <div>
+
+                        <span class="package-note" data-en="Gentle Feline Care Specialists" data-bn="বিড়ালের জন্য বিশেষ যত্নশীল গ্রুমিং" data-hi="बिल्लियों के लिए विशेष सौम्य देखभाल">Gentle Feline Care Specialists</span>
+
+                    </div>
+
+                    <ul class="price-list">
+
+                        <li><span data-en="Indie Cat Full Grooming" data-bn="ইন্ডি ক্যাট ফুল গ্রুমিং" data-hi="इंडी कैट फुल ग्रूमिंग">Indie Cat Full Grooming</span> <span class="price-tag">₹1,200</span></li>
+
+                        <li><span data-en="Persian Cat Full Grooming" data-bn="পার্সিয়ান ক্যাট ফুল গ্রুমিং" data-hi="पर्शियन कैट फुल ग्रूमिंग">Persian Cat Full Grooming</span> <span class="price-tag">₹1,400</span></li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- Individual Cleaning Services -->
+
+            <div class="cleaning-banner">
+
+                <div class="cleaning-title">
+
+                    <div class="card-header-badge" style="margin-bottom: 5px;">
+
+                        <i class="fas fa-pump-soap"></i> <span data-en="Individual Cleaning & Hygiene" data-bn="আলাদা ক্লিনিং ও হাইজিন পরিষেবা" data-hi="व्यक्तिगत क्लीनिंग और हाइजीन सेवाएं">Individual Cleaning & Hygiene</span>
+
+                    </div>
+
+                    <p style="font-size: 0.9rem; color: var(--text-gray);" data-en="Quick hygiene touch-ups starting at just ₹199 each" data-bn="যেকোনো একটি ক্লিনিং পরিষেবা মাত্র ₹১৯৯ টাকায়" data-hi="कोई भी एक क्लीनिंग सेवा मात्र ₹199 में">Quick hygiene touch-ups starting at just ₹199 each</p>
+
+                </div>
+
+                <div class="cleaning-grid">
+
+                    <div class="cleaning-item">
+
+                        <h4 data-en="Nail Cutting" data-bn="নখ কাটা" data-hi="नाखून काटना">Nail Cutting</h4>
+
+                        <span>₹199</span>
+
+                    </div>
+
+                    <div class="cleaning-item">
+
+                        <h4 data-en="Paws Cleaning" data-bn="থাবা পরিষ্কার" data-hi="पंजों की सफाई">Paws Cleaning</h4>
+
+                        <span>₹199</span>
+
+                    </div>
+
+                    <div class="cleaning-item">
+
+                        <h4 data-en="Anal Gland" data-bn="গ্ল্যান্ড ক্লিনিং" data-hi="ग्लैंड क्लीनिंग">Anal Gland</h4>
+
+                        <span>₹199</span>
+
+                    </div>
+
+                    <div class="cleaning-item">
+
+                        <h4 data-en="Eyes Cleaning" data-bn="চোখ পরিষ্কার" data-hi="आंखों की सफाई">Eyes Cleaning</h4>
+
+                        <span>₹199</span>
+
+                    </div>
+
+                    <div class="cleaning-item">
+
+                        <h4 data-en="Teeth Cleaning" data-bn="দাঁত পরিষ্কার" data-hi="दांतों की सफाई">Teeth Cleaning</h4>
+
+                        <span>₹199</span>
+
+                    </div>
+
+                    <div class="cleaning-item">
+
+                        <h4 data-en="Ears Cleaning" data-bn="কান পরিষ্কার" data-hi="कानों की सफाई">Ears Cleaning</h4>
+
+                        <span>₹199</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Products Showcase Section -->
+
+    <section id="products">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span><i class="fas fa-shopping-bag"></i> <span data-en="Everything Under One Roof" data-bn="সবকিছু এক ছাদের নিচে" data-hi="सब कुछ एक ही छत के नीचे">Everything Under One Roof</span></span>
+
+                <h2 data-en="Our In-Store Pet Collection" data-bn="আমাদের স্টোরের প্রোডাক্ট কালেকশন" data-hi="हमारे स्टोर का पेट कलेक्शन">Our In-Store Pet Collection</h2>
+
+                <p data-en="Top trusted brands like Drools, Purepet, Maxi, Petex & more available right at our store." data-bn="Drools, Purepet, Maxi, Petex সহ সেরা ব্র্যান্ডের খাবার ও অ্যাক্সেসরিজ আমাদের স্টোরে উপলব্ধ।" data-hi="Drools, Purepet, Maxi, Petex जैसे टॉप भरोसेमंद ब्रांड्स हमारे स्टोर पर उपलब्ध हैं।">Top trusted brands like Drools, Purepet, Maxi, Petex & more available right at our store.</p>
+
+            </div>
+
+
+            <div class="category-tabs">
+
+                <button class="tab-btn active" onclick="filterProducts('all', this)" data-en="All Products" data-bn="সব প্রোডাক্ট" data-hi="सभी प्रोडक्ट्स">All Products</button>
+
+                <button class="tab-btn" onclick="filterProducts('food', this)" data-en="Dry & Wet Food" data-bn="ড্রাই ও ওয়েট ফুড" data-hi="ड्राई और वेट फूड">Dry & Wet Food</button>
+
+                <button class="tab-btn" onclick="filterProducts('treats', this)" data-en="Bones & Chews" data-bn="বোনস ও চিউ" data-hi="बोन्स और च्यूज़">Bones & Chews</button>
+
+                <button class="tab-btn" onclick="filterProducts('grooming-tools', this)" data-en="Grooming & Hygiene" data-bn="গ্রুমিং ও হাইজিন" data-hi="ग्रूमिंग और हाइजीन">Grooming & Hygiene</button>
+
+                <button class="tab-btn" onclick="filterProducts('toys', this)" data-en="Toys & Accessories" data-bn="খেলনা ও অ্যাক্সেসরিজ" data-hi="खिलौने और एक्सेसरीज़">Toys & Accessories</button>
+
+            </div>
+
+
+            <div class="products-grid" id="productGrid">
+
+                <!-- Product 1: Dog Food -->
+
+                <div class="product-card" data-category="food">
+
+                    <div class="product-img">
+
+                        <span class="product-badge">Dog Nutrition</span>
+
+                        <img src="3.png" alt="Drools Dog Food">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <div>
+
+                            <h3 data-en="Drools Puppy & Adult Dry Food" data-bn="Drools পাপি ও অ্যাডাল্ট ড্রাই ফুড" data-hi="Drools पपी और एडल्ट ड्राई फूड">Drools Puppy & Adult Dry Food</h3>
+
+                            <p data-en="Complete chicken & egg nutrition packs for healthy growth, strong bones, and shiny coat." data-bn="সুস্থ বৃদ্ধি, মজবুত হাড় এবং উজ্জ্বল লোমের জন্য চিকেন ও এগ নিউট্রিশন প্যাক।" data-hi="स्वस्थ विकास, मजबूत हड्डियों और चमकदार कोट के लिए चिकन और एग न्यूट्रिशन पैक।">Complete chicken & egg nutrition packs for healthy growth, strong bones, and shiny coat.</p>
+
+                        </div>
+
+                        <a href="#booking" class="btn-enquire" data-en="Check Stock / Order" data-bn="স্টক জানুন / অর্ডার করুন" data-hi="स्टॉक जांचें / ऑर्डर करें">Check Stock / Order</a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Product 2: Wet Gravy -->
+
+                <div class="product-card" data-category="food">
+
+                    <div class="product-img">
+
+                        <span class="product-badge">Buy 5 Get 1 Free</span>
+
+                        <img src="1.jpg" alt="Drools Gravy Pouches">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <div>
+
+                            <h3 data-en="Drools Real Chunks in Gravy" data-bn="Drools রিয়েল চাঙ্কস ইন গ্রেভি" data-hi="Drools रियल चंक्स इन ग्रेवी">Drools Real Chunks in Gravy</h3>
+
+                            <p data-en="Available in Real Chicken, Duck with Pumpkin, Turkey & Wild Rice, and Tuscan Lamb flavors." data-bn="চিকেন, ডাক ও পাম্পকিন, টার্কি এবং ল্যাম্ব ফ্লেভারে উপলব্ধ।" data-hi="रियल चिकन, डक और पंपकिन, टर्की और लैंब फ्लेवर में उपलब्ध।">Available in Real Chicken, Duck with Pumpkin, Turkey & Wild Rice, and Tuscan Lamb flavors.</p>
+
+                        </div>
+
+                        <a href="#booking" class="btn-enquire" data-en="Check Stock / Order" data-bn="স্টক জানুন / অর্ডার করুন" data-hi="स्टॉक जांचें / ऑर्डर करें">Check Stock / Order</a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Product 3: Cat Food -->
+
+                <div class="product-card" data-category="food">
+
+                    <div class="product-img">
+
+                        <span class="product-badge">Cat Favorites</span>
+
+                        <img src="8.jpg" alt="Maxi, Purepet & Drools Cat Food">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <div>
+
+                            <h3 data-en="Maxi, Purepet & Drools Cat Food" data-bn="Maxi, Purepet ও Drools ক্যাট ফুড" data-hi="Maxi, Purepet और Drools कैट फूड">Maxi, Purepet & Drools Cat Food</h3>
+
+                            <p data-en="Ocean fish & chicken dry kibble plus Drools Chicken Mousse packs for kittens and adult cats." data-bn="বিড়ালছানা ও বড় বিড়ালের জন্য ওশান ফিশ ও চিকেন ড্রাই ফুড এবং চিকেন মুজ।" data-hi="बिल्ली के बच्चों और बड़ी बिल्लियों के लिए ओशन फिश और चिकन ड्राई फूड व चिकन मूस।">Ocean fish & chicken dry kibble plus Drools Chicken Mousse packs for kittens and adult cats.</p>
+
+                        </div>
+
+                        <a href="#booking" class="btn-enquire" data-en="Check Stock / Order" data-bn="স্টক জানুন / অর্ডার করুন" data-hi="स्टॉक जांचें / ऑर्डर करें">Check Stock / Order</a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Product 4: Chews & Bones -->
+
+                <div class="product-card" data-category="treats">
+
+                    <div class="product-img">
+
+                        <span class="product-badge">Dental Care</span>
+
+                        <img src="129751.jpg" alt="Petex Healthy Dog Chews">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <div>
+
+                            <h3 data-en="Petex Rawhide Bones & Munchies" data-bn="Petex র-হাইড বোনস ও মাঞ্চিস" data-hi="Petex रॉहाइड बोन्स और मंचीज़">Petex Rawhide Bones & Munchies</h3>
+
+                            <p data-en="Calcium-rich pressed bones, knotted bones, and flavored dental sticks for all dog breeds." data-bn="সব প্রজাতির কুকুরের জন্য ক্যালসিয়াম সমৃদ্ধ প্রেসড বোন ও ফ্লেভারড ডেন্টাল স্টিক।" data-hi="सभी नस्लों के कुत्तों के लिए कैल्शियम युक्त प्रेस्ड बोन्स और फ्लेवर्ड डेंटल स्टिक्स।">Calcium-rich pressed bones, knotted bones, and flavored dental sticks for all dog breeds.</p>
+
+                        </div>
+
+                        <a href="#booking" class="btn-enquire" data-en="Check Stock / Order" data-bn="স্টক জানুন / অর্ডার করুন" data-hi="स्टॉक जांचें / ऑर्डर करें">Check Stock / Order</a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Product 5: Hygiene & Care -->
+
+                <div class="product-card" data-category="grooming-tools">
+
+                    <div class="product-img">
+
+                        <span class="product-badge">Hygiene & Care</span>
+
+                        <img src="129698.jpg" alt="Pet Care Sprays, Wipes & Pads">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <div>
+
+                            <h3 data-en="Sprays, Wipes, Pads & Pet Shoes" data-bn="স্প্রে, ওয়াইপস, প্যাডস ও পেট শুজ" data-hi="स्प्रे, वाइप्स, पैड्स और पेट शूज़">Sprays, Wipes, Pads & Pet Shoes</h3>
+
+                            <p data-en="Puppy training spray, anti-chew spray, kennel wash, absorbent pee pads, paw washers & shoes." data-bn="ট্রেনিং স্প্রে, অ্যান্টি-চিউ স্প্রে, কেনেল ওয়াশ, পি প্যাডস, প ওয়াশার ও জুতো।" data-hi="ट्रेनिंग स्प्रे, एंटी-च्यू स्प्रे, केनेल वॉश, पी पैड्स, पॉ वॉशर और पेट शूज़।">Puppy training spray, anti-chew spray, kennel wash, absorbent pee pads, paw washers & shoes.</p>
+
+                        </div>
+
+                        <a href="#booking" class="btn-enquire" data-en="Check Stock / Order" data-bn="স্টক জানুন / অর্ডার করুন" data-hi="स्टॉक जांचें / ऑर्डर करें">Check Stock / Order</a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Product 6: Grooming Tools -->
+
+                <div class="product-card" data-category="grooming-tools">
+
+                    <div class="product-img">
+
+                        <span class="product-badge">Home Grooming</span>
+
+                        <img src="129697.jpg" alt="Nail Clippers, Brushes & Litter Scoops">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <div>
+
+                            <h3 data-en="Clippers, Brushes & Litter Scoops" data-bn="ক্লিপার, ব্রাশ ও লিটার স্কুপ" data-hi="क्लिपर्स, ब्रश और लिटर स्कूप">Clippers, Brushes & Litter Scoops</h3>
+
+                            <p data-en="Petex nail clippers, grooming gloves, pet toothbrushes, nursing bottles & cat litter scoops." data-bn="নেইল ক্লিপার, গ্রুমিং গ্লাভস, পেট টুথব্রাশ, ফিডিং বোতল ও ক্যাট লিটার স্কুপ।" data-hi="नेल क्लिपर्स, ग्रूमिंग ग्लव्स, पेट टूथब्रश, फीडिंग बोतल और कैट लिटर स्कूप।">Petex nail clippers, grooming gloves, pet toothbrushes, nursing bottles & cat litter scoops.</p>
+
+                        </div>
+
+                        <a href="#booking" class="btn-enquire" data-en="Check Stock / Order" data-bn="স্টক জানুন / অর্ডার করুন" data-hi="स्टॉक जांचें / ऑर्डर करें">Check Stock / Order</a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Product 7: Pet Toys -->
+
+                <div class="product-card" data-category="toys">
+
+                    <div class="product-img">
+
+                        <span class="product-badge">Playtime Fun</span>
+
+                        <img src="129753.jpg" alt="Interactive Pet Toys">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <div>
+
+                            <h3 data-en="Squeaky & TPR Chew Toys" data-bn="স্কুইকি ও চিউ খেলনা" data-hi="स्क्वीकी और च्यू खिलौने">Squeaky & TPR Chew Toys</h3>
+
+                            <p data-en="Durable TPR rubber balls, chew bones, dumbbells, and fun squeaky chicken toys for active pets." data-bn="মজবুত রাবার বল, চিউ বোন, ডাম্বেল এবং মজার স্কুইকি চিকেন খেলনা।" data-hi="मजबूत रबर बॉल्स, च्यू बोन्स, डंबल और मज़ेदार स्क्वीकी चिकन खिलौने।">Durable TPR rubber balls, chew bones, dumbbells, and fun squeaky chicken toys for active pets.</p>
+
+                        </div>
+
+                        <a href="#booking" class="btn-enquire" data-en="Check Stock / Order" data-bn="স্টক জানুন / অর্ডার করুন" data-hi="स्टॉक जांचें / ऑर्डर करें">Check Stock / Order</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Storefront Section -->
+
+    <section id="about" style="padding-top: 20px;">
+
+        <div class="container">
+
+            <div class="store-banner">
+
+                <div class="store-text">
+
+                    <h2 data-en="Visit Mochi and Meow Store" data-bn="আমাদের স্টোরে আসুন" data-hi="हमारे स्टोर पर पधारें">Visit Mochi and Meow Store</h2>
+
+                    <p data-en="Step into a clean, welcoming, and pet-friendly space designed with love for your furry companions." data-bn="আপনার আদরের পোষ্যের জন্য ভালোবাসা দিয়ে সাজানো পরিচ্ছন্ন ও পেট-ফ্রেন্ডলি স্টোরে স্বাগতম।" data-hi="आपके प्यारे पालतू साथियों के लिए प्यार से सजाए गए स्वच्छ और पेट-फ्रेंडली स्टोर में आपका स्वागत है।">Step into a clean, welcoming, and pet-friendly space designed with love for your furry companions.</p>
+
+                    <ul class="store-features">
+
+                        <li><i class="fas fa-check-circle"></i> <span data-en="Dedicated & Hygienic Grooming Studio" data-bn="পরিচ্ছন্ন ও স্বাস্থ্যকর গ্রুমিং স্টুডিও" data-hi="स्वच्छ और समर्पित ग्रूमिंग स्टूडियो">Dedicated & Hygienic Grooming Studio</span></li>
+
+                        <li><i class="fas fa-check-circle"></i> <span data-en="100% Authentic Dog & Cat Food Brands" data-bn="১০০% আসল ডগ ও ক্যাট ফুড ব্র্যান্ড" data-hi="100% असली डॉग और कैट फूड ब्रांड्स">100% Authentic Dog & Cat Food Brands</span></li>
+
+                        <li><i class="fas fa-check-circle"></i> <span data-en="Wide Range of Toys, Treats & Accessories" data-bn="খেলনা, ট্রিটস ও অ্যাক্সেসরিজের বিশাল সম্ভার" data-hi="खिलौने, ट्रीट्स और एक्सेसरीज़ की विशाल रेंज">Wide Range of Toys, Treats & Accessories</span></li>
+
+                        <li><i class="fas fa-check-circle"></i> <span data-en="Call Us: +91 98301 56503" data-bn="ফোন করুন: +৯১ ৯৮৩০১ ৫৬৫০৩" data-hi="कॉल करें: +91 98301 56503">Call Us: +91 98301 56503</span></li>
+
+                    </ul>
+
+                    <div class="store-actions">
+
+                        <a href="https://maps.app.goo.gl/3ptx5JWLwRHrmEYq5?g_st=aw" target="_blank" class="btn-map">
+
+                            <i class="fas fa-map-marked-alt"></i> <span data-en="Open Google Maps" data-bn="গুগল ম্যাপ দেখুন" data-hi="गूगल मैप्स खोलें">Open Google Maps</span>
+
+                        </a>
+
+                        <a href="tel:+919830156503" class="btn-book" style="text-decoration: none;">
+
+                            <i class="fas fa-phone-alt"></i> <span data-en="Call Now" data-bn="কল করুন" data-hi="अभी कॉल करें">Call Now</span>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="store-photo">
+
+                    <img src="129953.jpg" alt="Mochi and Meow Storefront">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Appointment & Order Booking Section -->
+
+    <section id="booking">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span><i class="fab fa-whatsapp"></i> Quick & Easy</span>
+
+                <h2 data-en="Book Grooming or Enquire Products" data-bn="গ্রুমিং বুকিং বা প্রোডাক্ট অর্ডার করুন" data-hi="ग्रूमिंग बुक करें या प्रोडक्ट ऑर्डर करें">Book Grooming or Enquire Products</h2>
+
+                <p data-en="Fill out the details below to send an instant booking request directly to our WhatsApp." data-bn="নিচের ফর্মটি পূরণ করে সরাসরি আমাদের হোয়াটসঅ্যাপে বুকিং বা অর্ডার রিকোয়েস্ট পাঠান।" data-hi="नीचे विवरण भरें और सीधे हमारे व्हाट्सएप पर बुकिंग या ऑर्डर अनुरोध भेजें।">Fill out the details below to send an instant booking request directly to our WhatsApp.</p>
+
+            </div>
+
+
+            <div class="booking-box">
+
+                <div class="contact-strip">
+
+                    <a href="tel:+919830156503" class="contact-pill">
+
+                        <i class="fas fa-phone-alt"></i> +91 98301 56503
+
+                    </a>
+
+                    <a href="https://maps.app.goo.gl/3ptx5JWLwRHrmEYq5?g_st=aw" target="_blank" class="contact-pill">
+
+                        <i class="fas fa-map-marker-alt"></i> <span data-en="Store Direction (Google Maps)" data-bn="স্টোরের ঠিকানা (গুগল ম্যাপ)" data-hi="स्टोर का पता (गूगल मैप्स)">Store Direction (Google Maps)</span>
+
+                    </a>
+
+                </div>
+
+
+                <form onsubmit="sendToWhatsApp(event)">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+
+                            <label data-en="Pet Parent Name *" data-bn="আপনার নাম *" data-hi="आपका नाम *">Pet Parent Name *</label>
+
+                            <input type="text" id="ownerName" placeholder="Enter your name" required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label data-en="Pet Name & Breed *" data-bn="পোষ্যের নাম ও ব্রিড *" data-hi="पालतू जानवर का नाम और नस्ल *">Pet Name & Breed *</label>
+
+                            <input type="text" id="petDetails" placeholder="e.g., Bruno (Golden Retriever)" required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label data-en="Select Service / Enquiry *" data-bn="সার্ভিস বা প্রোডাক্ট বেছে নিন *" data-hi="सेवा या प्रोडक्ट चुनें *">Select Service / Enquiry *</label>
+
+                            <select id="serviceType" required>
+
+                                <option value="Normal Bath">Normal Bath (₹800 - ₹1,500)</option>
+
+                                <option value="Special Bath (Bath + Knots)">Special Bath (₹2,100 - ₹2,600)</option>
+
+                                <option value="Full Dog Grooming">Full Dog Grooming (₹1,300 - ₹3,000)</option>
+
+                                <option value="Full Cat Grooming">Full Cat Grooming (₹1,200 - ₹1,400)</option>
+
+                                <option value="Individual Cleaning (₹199)">Individual Cleaning (Nail/Paw/Ear/Teeth - ₹199)</option>
+
+                                <option value="Pet Food / Product Order">Pet Food / Product Order Enquiry</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label data-en="Preferred Date" data-bn="পছন্দের তারিখ" data-hi="पसंदीदा तारीख">Preferred Date</label>
+
+                            <input type="date" id="bookingDate">
+
+                        </div>
+
+                        <div class="form-group full">
+
+                            <label data-en="Additional Notes (Coat type, product names, etc.)" data-bn="অতিরিক্ত তথ্য (প্রোডাক্টের নাম বা বিশেষ কোনো নির্দেশ)" data-hi="अतिरिक्त जानकारी (प्रोडक्ट का नाम या कोई विशेष निर्देश)">Additional Notes (Coat type, product names, etc.)</label>
+
+                            <input type="text" id="notes" placeholder="Any special instructions or product list...">
+
+                        </div>
+
+                        <div class="form-group full">
+
+                            <button type="submit" class="btn-submit">
+
+                                <i class="fab fa-whatsapp"></i> <span data-en="Send Request via WhatsApp" data-bn="হোয়াটসঅ্যাপে রিকোয়েস্ট পাঠান" data-hi="व्हाट्सएप पर अनुरोध भेजें">Send Request via WhatsApp</span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-tagline">GROOM • CARE • LOVE</div>
+
+            <h3 style="color: white; font-size: 1.6rem;">mochi and meow</h3>
+
+            <p style="font-size: 0.9rem; margin-top: 5px;" data-en="Healthy paws and happy hearts" data-bn="সুস্থ থাবা আর খুশি মন" data-hi="स्वस्थ पंजे और खुश दिल">Healthy paws and happy hearts</p>
+
+           
+
+            <div class="footer-contact-links">
+
+                <a href="tel:+919830156503"><i class="fas fa-phone-alt"></i> +91 98301 56503</a>
+
+                <a href="https://maps.app.goo.gl/3ptx5JWLwRHrmEYq5?g_st=aw" target="_blank"><i class="fas fa-map-marker-alt"></i> Google Maps Location</a>
+
+            </div>
+
+
+            <div class="social-icons">
+
+                <a href="tel:+919830156503" title="Call Us"><i class="fas fa-phone-alt"></i></a>
+
+                <a href="https://wa.me/919830156503" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+                <a href="https://maps.app.goo.gl/3ptx5JWLwRHrmEYq5?g_st=aw" target="_blank" title="Google Maps"><i class="fas fa-map-marker-alt"></i></a>
+
+            </div>
+
+           
+
+            <p style="font-size: 0.8rem; opacity: 0.7; margin-top: 20px;">
+
+                &copy; 2026 Mochi and Meow Pet Shop & Grooming Studio. All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Floating WhatsApp Button -->
+
+    <a href="https://wa.me/919830156503" target="_blank" class="whatsapp-float" title="Chat on WhatsApp">
+
+        <i class="fab fa-whatsapp"></i>
+
+    </a>
+
+
+    <!-- JavaScript for Language Switch (English, Bangla, Hindi), Category Filtering & WhatsApp Booking -->
+
+    <script>
+
+        function setLanguage(lang) {
+
+            // Update active button state
+
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+
+            document.getElementById('btn-bn').classList.toggle('active', lang === 'bn');
+
+            document.getElementById('btn-hi').classList.toggle('active', lang === 'hi');
+
+
+            // Update all elements with data-en, data-bn, and data-hi attributes
+
+            const translatableElements = document.querySelectorAll('[data-en]');
+
+            translatableElements.forEach(el => {
+
+                const text = el.getAttribute(`data-${lang}`);
+
+                if (text) {
+
+                    el.innerHTML = text;
+
+                }
+
+            });
+
+        }
+
+
+        function filterProducts(category, clickedBtn) {
+
+            const cards = document.querySelectorAll('.product-card');
+
+            const buttons = document.querySelectorAll('.tab-btn');
+
+
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            clickedBtn.classList.add('active');
+
+
+            cards.forEach(card => {
+
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+
+                    card.style.display = 'flex';
+
+                } else {
+
+                    card.style.display = 'none';
+
+                }
+
+            });
+
+        }
+
+
+        function sendToWhatsApp(e) {
+
+            e.preventDefault();
+
+            const phoneNumber = "919830156503";
+
+           
+
+            const name = document.getElementById('ownerName').value;
+
+            const pet = document.getElementById('petDetails').value;
+
+            const service = document.getElementById('serviceType').value;
+
+            const date = document.getElementById('bookingDate').value;
+
+            const notes = document.getElementById('notes').value;
+
+
+            const message = `Hello Mochi and Meow! 🐾%0A%0A*New Booking / Enquiry*%0A• *Name:* ${name}%0A• *Pet:* ${pet}%0A• *Service:* ${service}%0A• *Date:* ${date || 'Not specified'}%0A• *Notes:* ${notes || 'None'}`;
+
+
+            window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank');
+
+        }
+
+    </script>
+
+</body>
+
+</html>
