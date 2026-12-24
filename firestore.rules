@@ -1,0 +1,40 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Only the shop's verified Google/email account. Keep in step with assets/js/config.js
+    function isShop() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email == 'themochinmeow@gmail.com';
+    }
+    function mine(uid) { return request.auth != null && request.auth.uid == uid; }
+
+    match /users/{uid} {
+      allow read: if mine(uid) || isShop();
+      allow create, update: if mine(uid) && request.resource.data.uid == uid;
+    }
+
+    match /orders/{id} {
+      allow read: if isShop() || (request.auth != null && resource.data.uid == request.auth.uid);
+
+      // Customers can only raise a new, unpaid request for themselves
+      allow create: if isShop() || (
+        mine(request.resource.data.uid)
+        && request.resource.data.status == 'requested'
+        && request.resource.data.paid == false
+        && request.resource.data.amount == null
+        && request.resource.data.type in ['booking', 'order']);
+
+      // Customers can only cancel, and only before the shop confirms
+      allow update: if isShop() || (
+        request.auth != null
+        && resource.data.uid == request.auth.uid
+        && resource.data.status == 'requested'
+        && request.resource.data.status == 'cancelled'
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'history']));
+
+      allow delete: if isShop();
+    }
+  }
+}

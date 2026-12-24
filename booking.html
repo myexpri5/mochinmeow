@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book grooming · mochi n meow</title>
+<meta name="description" content="Request a grooming slot.">
+<link rel="icon" href="assets/img/emblem.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Sora:wght@600;700;800&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css"><link rel="stylesheet" href="assets/css/site.css">
+<script>try{var t=JSON.parse(localStorage.getItem('mnm_theme'));if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body class="public" data-page="booking.html">
+<main class="wrap"><div class="page-hero"><h1 data-reveal data-en="Book a visit" data-bn="বুকিং করুন" data-hi="बुकिंग करें">Book a visit</h1><p data-en="Tell us about your pet and when you would like to come." data-bn="আপনার পোষ্য ও পছন্দের সময় জানান।" data-hi="अपने पालतू और पसंदीदा समय के बारे में बताएं।">Tell us about your pet and when you would like to come.</p></div><form class="glass pad" id="bookForm" style="max-width:760px;margin:1.5rem auto 0">
+<div class="row2"><div class="field"><label for="bName" data-en="Your name *" data-bn="আপনার নাম *" data-hi="आपका नाम *">Your name *</label><input id="bName" required autocomplete="name" maxlength="60"></div><div class="field"><label for="bPhone" data-en="Mobile number *" data-bn="মোবাইল নম্বর *" data-hi="मोबाइल नंबर *">Mobile number *</label><input id="bPhone" type="tel" required pattern="[0-9+ ]{10,15}" autocomplete="tel" maxlength="15"></div><div class="field"><label for="bPet" data-en="Pet name &amp; breed *" data-bn="পোষ্যের নাম ও ব্রিড *" data-hi="पालतू का नाम और नस्ल *">Pet name & breed *</label><input id="bPet" required maxlength="80" placeholder="Bruno (Golden Retriever)" list="myPets"><datalist id="myPets"></datalist></div><div class="field"><label for="bService" data-en="Service *" data-bn="সার্ভিস *" data-hi="सेवा *">Service *</label><select id="bService"></select></div><div class="field"><label for="bOption" data-en="Breed / coat or type *" data-bn="ব্রিড / কোট বা ধরন *" data-hi="ब्रीड / कोट या प्रकार *">Breed / coat or type *</label><select id="bOption"></select></div><div class="field"><label for="bDate" data-en="Preferred date *" data-bn="পছন্দের তারিখ *" data-hi="पसंदीदा तारीख *">Preferred date *</label><input id="bDate" type="date" required></div><div class="field"><label for="bSlot" data-en="Preferred time" data-bn="পছন্দের সময়" data-hi="पसंदीदा समय">Preferred time</label><select id="bSlot"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div><div class="field"><label for="bNotes" data-en="Notes" data-bn="অতিরিক্ত তথ্য" data-hi="अतिरिक्त जानकारी">Notes</label><input id="bNotes" maxlength="200"></div></div>
+<p style="margin-bottom:1rem"><span data-en="Listed price" data-bn="তালিকাভুক্ত দাম" data-hi="सूची मूल्य">Listed price</span>: <b id="bPrice" style="font-size:1.4rem"></b></p>
+<button class="btn btn-primary" style="width:100%"><span data-en="Continue" data-bn="এগিয়ে যান" data-hi="आगे बढ़ें">Continue</span></button></form>
+<div class="glass pad" id="bookDone" style="max-width:760px;margin:1.5rem auto 0;text-align:center" hidden></div></main>
+<script src="assets/js/config.js"></script><script src="assets/js/data.js"></script><script src="assets/js/app.js"></script>
+<script src="assets/js/store.js"></script><script src="assets/js/pages.js"></script>
+</body>
+</html>
