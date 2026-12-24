@@ -17,8 +17,8 @@ window.SHOP = {
 /* Paste your Firebase web config here to switch on real customer accounts
    (see SETUP.md). While apiKey is empty the site runs in DEMO mode. */
 window.FIREBASE_CONFIG = {
-  apiKey: '',
-  authDomain: '',
-  projectId: '',
-  appId: ''
+  apiKey: 'AIzaSyDdIFSwUnCab3dH31ATMtM2Mvl48jZr5pw',
+  authDomain: 'mochi-n-meow.firebaseapp.com',
+  projectId: 'mochi-n-meow',
+  appId: '1:771179303478:web:b3bf698f07c3636a9f3e97'
 };
